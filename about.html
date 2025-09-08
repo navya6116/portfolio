@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Navya Gupta, a Computer Science student passionate about technology and innovation.">
+    <title>About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav role="navigation">
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./about.html" aria-current="page">About</a></li>
+                <li><a href="./project.html">Projects</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="about-section parallax">
+        <h1>About Me</h1>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1750247612191-61b3627be867?w=300&auto=format&fit=crop&q=60" alt="Navya Gupta's profile picture" height="300px" width="300px">
+            </div>
+            <p>Hello! I'm Navya Gupta, a B.E. Computer Science and Engineering student at Chitkara University. I'm passionate about technology, problem-solving, and creating innovative digital solutions. My academic journey has helped me build a strong foundation in programming, software development, and emerging technologies. I love tackling challenges, working on real-world projects, and continuously growing my skills in web development, data structures, and more.</p>
+        </div>
+
+        <h3>Skills</h3>
+        <div class="skills-container">
+            <div class="skill">
+                <span class="skill-name">HTML</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 90%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <span class="skill-name">CSS</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <span class="skill-name">JavaScript</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <span class="skill-name">Git/GitHub</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <span class="skill-name">Python</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 70%;"></div>
+                </div>
+            </div>
+            <div class="skill">
+                <span class="skill-name">SQL</span>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 65%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <h3>My Journey</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-icon">🎓</div>
+                <div class="timeline-content">
+                    <h4>2023: High School Graduation</h4>
+                    <p>Completed 12th grade at DAV Centenary Public School, excelling in academics and extracurriculars.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">💻</div>
+                <div class="timeline-content">
+                    <h4>2024: Started B.E. at Chitkara University</h4>
+                    <p>Began my journey in Computer Science and Engineering, diving into programming and tech.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">🏆</div>
+                <div class="timeline-content">
+                    <h4>2025: Earned Certifications</h4>
+                    <p>Completed courses in Design Thinking, Marketing, and AI (ChatGPT, Grok).</p>
+                </div>
+            </div>
+        </div>
+
+        <h3>Hobbies</h3>
+        <ul class="hobbies-list">
+            <li>Coding</li>
+            <li>Travelling</li>
+            <li>Reading</li>
+            <li>Cooking</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 Navya Gupta</p>
+        <p>Find me on
+            <a href="https://twitter.com/yourusername" target="_blank">Twitter</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+            <a href="httpsniony.com/in/yourusername" target="_blank">LinkedIn</a>
+            <a href="https://github.com/navya6116" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+    <script>
+        // Animate progress bars on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            const progressBars = document.querySelectorAll('.progress');
+            progressBars.forEach(bar => {
+                const width = bar.style.width;
+                bar.style.width = '0%';
+                setTimeout(() => {
+                    bar.style.transition = 'width 1.5s ease-in-out';
+                    bar.style.width = width;
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Navya Gupta, a Computer Science student showcasing skills and projects.">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header>
+        <nav role="navigation">
+            <ul>
+                <li><a href="./index.html" aria-current="page">Home</a></li>
+                <li><a href="./about.html">About</a></li>
+                <li><a href="./project.html">Projects</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="particles" id="particles-js"></div>
+        <h1>Hi, I'm Navya Gupta</h1>
+        <p class="typing-text">Computer Science Student | Tech Enthusiast | Lifelong Learner</p>
+    </section>
+
+    <section class="credentials">
+        <h3>Certifications</h3>
+        <div class="certifications-container">
+            <div class="certification-card">
+                <div class="certification-card-inner">
+                    <div class="certification-card-front">
+                        <h4>Design Thinking</h4>
+                    </div>
+                    <div class="certification-card-back">
+                        <p>Issued by: Coursera<br>Date: June 2024</p>
+                    </div>
+                </div>
+            </div>
+            <div class="certification-card">
+                <div class="certification-card-inner">
+                    <div class="certification-card-front">
+                        <h4>Marketing</h4>
+                    </div>
+                    <div class="certification-card-back">
+                        <p>Issued by: Google Digital Garage<br>Date: August 2024</p>
+                    </div>
+                </div>
+            </div>
+            <div class="certification-card">
+                <div class="certification-card-inner">
+                    <div class="certification-card-front">
+                        <h4>AI Fundamentals</h4>
+                    </div>
+                    <div class="certification-card-back">
+                        <p>Issued by: Udemy<br>Date: January 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <figure>
+            <img src="https://plus.unsplash.com/premium_photo-1751358174687-88a777c6a194?w=300&auto=format&fit=crop&q=60" alt="Navya Gupta's profile picture" height="300px" width="300px">
+        </figure>
+
+        <h3>Academic Qualifications</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Year</th>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Year">2023</td>
+                    <td data-label="Qualification">High School (12th Passed)</td>
+                    <td data-label="Institution">DAV Centenary Public School</td>
+                </tr>
+                <tr>
+                    <td data-label="Year">2024</td>
+                    <td data-label="Qualification">Bachelor of Engineering and Technology</td>
+                    <td data-label="Institution">Chitkara University</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <footer>
+        <p>© 2025 Navya Gupta</p>
+        <p>Find me on
+            <a href="https://twitter.com/yourusername" target="_blank">Twitter</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+            <a href="https://github.com/navya6116" target="_blank">GitHub</a>
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        // Initialize particles.js
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 50, density: { enable: true, value_area: 800 } },
+                color: { value:'#8ec5fc' },
+                shape: { type: 'circle' },
+                opacity: { value: 0.5, random: true },
+                size: { value: 3, random: true },
+                move: { enable: true, speed: 2, direction: 'random' }
+            },
+            interactivity: {
+                events: { onhover: { enable: true, mode: 'repulse' } }
+            }
+        });
+    </script>
+</body>
+</html>
